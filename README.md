@@ -12,26 +12,22 @@
 
 ---
 
+
 ## 2. Выбранный стек и окружение
 
-*(Оставьте один выбранный вариант и впишите ваши актуальные версии)*
-
-### Вариант А: Kotlin (Native Android)
-* **Стек:** Kotlin, Jetpack Compose, Material 3, Navigation Compose, ViewModel + StateFlow, Room, DataStore, Activity Result API, JUnit, Compose UI Tests.
-* **Версии:** Android Studio `2025.x / 2026.x`, JDK `17`, Android SDK `API 34+`, Gradle `8.x`.
-* **Команды:**
-  * Сборка: `./gradlew assembleDebug`
-  * Установка: `./gradlew installDebug`
-  * Тесты: `./gradlew testDebugUnitTest`
-
-### Вариант Б: React Native
-* **Стек:** React Native (Community CLI без Expo), TypeScript, React Navigation, AsyncStorage, react-native-image-picker, Jest, React Native Testing Library.
-* **Версии:** Node.js `v20/v22 LTS`, npm `10.x`, JDK `17`, Android SDK `API 34+`.
-* **Команды:**
-  * Установка зависимостей: `npm install`
-  * Запуск Metro: `npx react-native start`
-  * Запуск на Android: `npx react-native run-android`
-  * Тесты: `npm test`
+### Java (Native Android)
+* **Стек:** Java 17, Android SDK, XML Layouts (Material Components 3), Android Jetpack Navigation, ViewModel + LiveData, Room, SharedPreferences / DataStore, Activity Result API, JUnit 4, Espresso UI Tests.
+* **Версии инструментов:**
+  * Android Studio: `2025.x / 2026.x`
+  * JDK: `17` (`java -version`)
+  * Android SDK / Target API: `API 34+`
+  * Gradle: `8.x`
+* **Команды сборки и запуска:**
+  * Сборка debug APK: `./gradlew assembleDebug`
+  * Установка на эмулятор/устройство: `./gradlew installDebug`
+  * Запуск unit-тестов: `./gradlew testDebugUnitTest`
+  * Запуск UI-тестов: `./gradlew connectedAndroidTest`
+`
 
 ---
 
